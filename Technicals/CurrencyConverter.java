@@ -1,3 +1,4 @@
+package Technicals;
 import java.util.Scanner;
 
 public class CurrencyConverter {
