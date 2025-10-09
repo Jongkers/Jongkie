@@ -1,3 +1,5 @@
+package Technical6;
+
 class Room {
     private int roomNo;
     private String roomType;
