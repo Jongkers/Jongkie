@@ -1,6 +1,4 @@
-package Technical6;
-
-class Room {
+public class Room {
     private int roomNo;
     private String roomType;
     private double roomArea;
